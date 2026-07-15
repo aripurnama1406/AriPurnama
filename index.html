@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Ari Purnama — Portofolio</title>
+<meta name="description" content="Portofolio Muhammad Ari Purnama — Web Development, Purchasing, Administration.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <img src="assets/photo-square.jpg" alt="Foto Muhammad Ari Purnama" class="brand-mark">
+      <span class="brand-name">Ari Purnama</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+      <a href="#home" class="nav-link active" data-tab="home">Profil</a>
+      <a href="#about" class="nav-link" data-tab="about">Tentang</a>
+      <a href="#experience" class="nav-link" data-tab="experience">Pengalaman</a>
+      <a href="#projects" class="nav-link" data-tab="projects">Proyek</a>
+      <a href="#education" class="nav-link" data-tab="education">Pendidikan</a>
+      <a href="#skills" class="nav-link" data-tab="skills">Kemampuan</a>
+      <a href="#contact" class="nav-link nav-cta" data-tab="contact">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section id="home" class="section hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="status-pill">
+          <span class="status-dot"></span>
+          Terbuka untuk peluang baru
+        </span>
+
+        <h1 class="hero-name">Muhammad Ari Purnama</h1>
+
+        <div class="hero-role" aria-live="polite">
+          <span class="role-fixed">Fokus pada</span>
+          <span id="roleText" class="role-text">Pengembangan Web</span>
+        </div>
+
+        <p class="hero-summary">
+          Lulusan Teknik Informatika yang membawa dua kekuatan sekaligus: membangun
+          antarmuka web dan mengelola proses pengadaan barang secara langsung.
+          Terbiasa bekerja dengan presisi, dokumentasi rapi, dan pemecahan masalah
+          berbasis data — siap berkontribusi di bidang teknologi maupun administrasi.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
+          <a href="assets/CV_Muhammad_Ari_Purnama.pdf" class="btn btn-ghost" download>Unduh CV</a>
+        </div>
+
+        <ul class="hero-meta">
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+            Bandung, Jawa Barat
+          </li>
+          <li>
+            <button class="meta-copy" data-copy="+6283804758263" type="button">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5c0-.6.4-1 1-1h3l2 5-2 1.5a11 11 0 0 0 5.5 5.5L15 14l5 2v3c0 .6-.4 1-1 1-8.3 0-15-6.7-15-15Z"/></svg>
+              <span class="copy-value">+62 838 0475 8263</span>
+            </button>
+          </li>
+          <li>
+            <button class="meta-copy" data-copy="aripurnama372@gmail.com" type="button">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 6.5 8 6 8-6"/></svg>
+              <span class="copy-value">aripurnama372@gmail.com</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-card">
+          <img src="assets/photo-portrait.jpg" alt="Foto profil Muhammad Ari Purnama" class="hero-photo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section" data-reveal>
+    <div class="container">
+      <p class="section-tag">Tentang</p>
+      <h2 class="section-title">Latar Belakang</h2>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Saya lulusan <strong>Teknik Informatika dari Universitas Sangga Buana YPKP</strong>
+            dengan IPK 3.61 dari skala 4.00. Selama masa studi, saya membangun pengalaman
+            praktis dalam pengembangan web full-stack menggunakan <strong>PHP (Laravel &amp; Native)</strong>,
+            serta terlibat dalam implementasi solusi <strong>IoT</strong>.
+          </p>
+          <p>
+            Di luar layar kode, saya juga terbiasa mengelola proses yang lebih formal —
+            negosiasi vendor, dokumen, dan angka pengadaan. Kombinasi ini membuat saya
+            terbiasa melihat masalah dari dua sisi: sistem dan proses. Saya sangat
+            bersemangat untuk memecahkan masalah kompleks melalui teknologi.
+          </p>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-number">3.61</span>
+          <span class="stat-divider">/ 4.00</span>
+          <span class="stat-label">Indeks Prestasi Kumulatif</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE — timeline ============ -->
+  <section id="experience" class="section alt" data-reveal>
+    <div class="container">
+      <p class="section-tag">Rekam Jejak</p>
+      <h2 class="section-title">Pengalaman Kerja</h2>
+
+      <div class="timeline">
+        <div class="timeline-track" aria-hidden="true"></div>
+
+        <article class="tl-item">
+          <div class="tl-node tl-node-active" aria-hidden="true"></div>
+          <div class="tl-content">
+            <span class="tl-badge tl-badge-active">Aktif — Jun 2025 s.d. Sekarang</span>
+            <h3 class="tl-role">Manager Pengadaan</h3>
+            <p class="tl-company">Sedjenak Mie Kopi</p>
+            <ul class="tl-points">
+              <li>Mencari, mengevaluasi, dan membangun hubungan jangka panjang dengan berbagai supplier atau vendor yang andal.</li>
+              <li>Membuat, menerbitkan, dan melacak dokumen Purchase Order dari awal hingga barang diterima.</li>
+              <li>Memantau tren harga di pasar dan memastikan barang yang dikirim sesuai dengan standar spesifikasi perusahaan.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-node" aria-hidden="true"></div>
+          <div class="tl-content">
+            <span class="tl-badge">Okt 2024 — Jan 2025</span>
+            <h3 class="tl-role">Frontend Developer</h3>
+            <p class="tl-company">PT IPMS</p>
+            <ul class="tl-points">
+              <li>Merancang dan mengembangkan antarmuka web responsif dan ramah pengguna menggunakan HTML, CSS, JavaScript, dan Bootstrap di dalam ekosistem PHP Laravel.</li>
+              <li>Membuat desain tata letak yang intuitif untuk fitur internal, termasuk sistem otomatisasi penomoran kop surat digital.</li>
+              <li>Berkolaborasi dalam tim beranggotakan 2 orang untuk membangun dan memodernisasi situs web resmi perusahaan sebagai Front-End Developer.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section" data-reveal>
+    <div class="container">
+      <p class="section-tag">Proyek</p>
+      <h2 class="section-title">Karya Terpilih</h2>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 4v16"/></svg>
+          </div>
+          <span class="project-tag">PT IPMS · 2024</span>
+          <h3 class="project-title">Modernisasi Situs Resmi Perusahaan</h3>
+          <p class="project-desc">
+            Merancang ulang antarmuka situs resmi perusahaan agar lebih responsif dan
+            ramah pengguna, dikembangkan dalam ekosistem PHP Laravel bersama tim
+            beranggotakan 2 developer.
+          </p>
+          <ul class="project-stack">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li><li>Laravel</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v6H4zM4 14h10v6H4z"/><path d="M8 17h2"/></svg>
+          </div>
+          <span class="project-tag">PT IPMS · 2024</span>
+          <h3 class="project-title">Otomatisasi Penomoran Kop Surat Digital</h3>
+          <p class="project-desc">
+            Membangun fitur internal untuk mengotomatiskan penomoran dokumen kop surat
+            digital, lengkap dengan tata letak yang intuitif agar mudah dipakai tim
+            non-teknis di perusahaan.
+          </p>
+          <ul class="project-stack">
+            <li>PHP</li><li>Laravel</li><li>MySQL</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION & CERTIFICATION ============ -->
+  <section id="education" class="section" data-reveal>
+    <div class="container">
+      <p class="section-tag">Kualifikasi</p>
+      <h2 class="section-title">Pendidikan &amp; Sertifikasi</h2>
+
+      <div class="edu-grid">
+        <div class="timeline timeline-single">
+          <div class="timeline-track" aria-hidden="true"></div>
+          <article class="tl-item">
+            <div class="tl-node tl-node-active" aria-hidden="true"></div>
+            <div class="tl-content">
+              <span class="tl-badge tl-badge-active">Okt 2021 — Mar 2026</span>
+              <h3 class="tl-role">Informatics Engineering</h3>
+              <p class="tl-company">Universitas Sangga Buana</p>
+              <p class="edu-note">Volunteer OSPEK mahasiswa baru &nbsp;·&nbsp; IPK 3.61/4.00</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="cert-list">
+          <article class="cert-card">
+            <div class="cert-icon">MS</div>
+            <div class="cert-info">
+              <h4 class="cert-name">Microsoft Office Specialist</h4>
+              <p class="cert-issuer">Excel Associate &amp; Microsoft 365 Apps — Certiport</p>
+              <span class="cert-valid">Berlaku Nov 2025 — Nov 2030</span>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-icon cert-icon-alt">OA</div>
+            <div class="cert-info">
+              <h4 class="cert-name">Database Management System</h4>
+              <p class="cert-issuer">Oracle Academy</p>
+              <span class="cert-valid">Sertifikasi DBMS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section alt" data-reveal>
+    <div class="container">
+      <p class="section-tag">Kemampuan</p>
+      <h2 class="section-title">Yang Saya Kuasai</h2>
+
+      <div class="skills-grid">
+        <div class="skill-panel skill-panel-indigo">
+          <h3 class="skill-panel-title">Teknis</h3>
+          <ul class="pill-list">
+            <li class="pill">JavaScript</li>
+            <li class="pill">CSS</li>
+            <li class="pill">HTML</li>
+            <li class="pill">Microsoft Office</li>
+          </ul>
+        </div>
+        <div class="skill-panel skill-panel-mint">
+          <h3 class="skill-panel-title">Non-Teknis</h3>
+          <ul class="pill-list">
+            <li class="pill">Teamwork</li>
+            <li class="pill">Purchasing</li>
+            <li class="pill">Analytical Skills</li>
+            <li class="pill">Administration</li>
+          </ul>
+        </div>
+        <div class="skill-panel skill-panel-neutral">
+          <h3 class="skill-panel-title">Bahasa</h3>
+          <ul class="lang-list">
+            <li>
+              <span class="lang-name">Bahasa Indonesia</span>
+              <span class="lang-level">Mahir</span>
+            </li>
+            <li>
+              <span class="lang-name">Bahasa Inggris</span>
+              <span class="lang-level">Menengah</span>
+            </li>
+          </ul>
+          <p class="lang-note">Pernah mencapai skor TOEFL 560</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact-section" data-reveal>
+    <div class="container">
+      <p class="section-tag">Kontak</p>
+      <h2 class="section-title">Mari Terhubung</h2>
+      <p class="contact-lead">Terbuka untuk peluang di bidang teknologi maupun administrasi dan pengadaan.</p>
+
+      <div class="contact-grid">
+        <button class="contact-card meta-copy" data-copy="aripurnama372@gmail.com" type="button">
+          <span class="contact-label">Email</span>
+          <span class="contact-value copy-value">aripurnama372@gmail.com</span>
+          <span class="contact-hint">Klik untuk salin</span>
+        </button>
+        <button class="contact-card meta-copy" data-copy="+6283804758263" type="button">
+          <span class="contact-label">Telepon</span>
+          <span class="contact-value copy-value">+62 838 0475 8263</span>
+          <span class="contact-hint">Klik untuk salin</span>
+        </button>
+        <div class="contact-card">
+          <span class="contact-label">Lokasi</span>
+          <span class="contact-value">Bandung, Jawa Barat</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Hak Cipta © Muhammad Ari Purnama</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Disalin ke clipboard</div>
+
+<script src="script.js"></script>
+</body>
+</html>
